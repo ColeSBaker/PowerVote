@@ -34,7 +34,7 @@
     "@types/react": "^19.0.12",
     "@types/react-dom": "^19.0.4",
     "@vitest/coverage-v8": "^5.0.5",
-    "eslint": "^8.57.1",
+    "eslint": "^10.17.0",
     "eslint-config-next": "^15.5.28",
     "eslint-plugin-react-hooks": "^7.0.1",
     "jsdom": "^25.0.1",
